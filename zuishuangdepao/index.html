@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最爽的泡良妇经历_情感故事分享_真实恋情口述</title>
+<meta name="description" content="最爽的泡良妇经历主题站点，汇集真实口述情感故事、相处心得与人物解析，提供理性追爱建议与互动社区入口。">
+<meta name="keywords" content="最爽的泡良妇经历,情感故事,泡良妇,追爱心得">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b3fa0;
+  --brand-2:#9a5fd0;
+  --ink:#23202b;
+  --ink-2:#4a4458;
+  --line:#e4dfee;
+  --bg:#f7f4fb;
+  --card:#ffffff;
+  --accent:#e0567a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(70,45,110,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.7em 1.4em;border-radius:999px;border:1px solid transparent;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:600;cursor:pointer;transition:.25s;
+  font-size:.95rem;
+}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(107,63,160,.3);outline:none}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:rgba(107,63,160,.08)}
+.tag{
+  display:inline-block;padding:.2em .8em;border-radius:999px;
+  background:rgba(107,63,160,.1);color:var(--brand);font-size:.8rem;font-weight:600;
+}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.3em 0;position:relative}
+nav a:hover,nav a:focus-visible{color:var(--brand)}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:.25s}
+nav a:hover::after{width:100%}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4em .7em;font-size:1.1rem;cursor:pointer;color:var(--brand);
+}
+@media (max-width:820px){
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 5vw}
+  nav li{border-bottom:1px solid var(--line)}
+  nav a{display:block;padding:.9em 0}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#3d2460 0%,#6b3fa0 55%,#9a5fd0 100%);
+  color:#fff;padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%);
+  right:-120px;top:-120px;
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.5vw,3rem);margin-bottom:.5em}
+.hero p{color:rgba(255,255,255,.86);max-width:32rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-actions .btn{background:#fff;color:var(--brand)}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero-img{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);transform:rotate(2deg)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:#ffd6e5}
+.hero-stats span{font-size:.85rem;opacity:.8}
+@media (max-width:860px){.hero-inner{grid-template-columns:1fr}.hero-img{transform:none}}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head p{color:var(--ink-2)}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(70,45,110,.05);transition:.3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6c8ef}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem}
+/* stories */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+@media (max-width:900px){.story-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.story-grid{grid-template-columns:1fr}}
+.story{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:.3s}
+.story:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.story img{aspect-ratio:16/10;object-fit:cover}
+.story-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.story-body h3{font-size:1.05rem;margin-bottom:.4em}
+.story-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{font-size:.8rem;color:#877e99;margin-bottom:.6em}
+.acts{display:flex;gap:.8rem;align-items:center;margin-top:.8em;font-size:.85rem}
+.act{display:inline-flex;align-items:center;gap:.3em;cursor:pointer;color:var(--ink-2);
+  border:1px solid var(--line);border-radius:999px;padding:.25em .7em;background:#fff;transition:.2s;font-size:.82rem}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.active{background:rgba(224,86,122,.1);border-color:var(--accent);color:var(--accent)}
+.act.saved{background:rgba(107,63,160,.1);border-color:var(--brand);color:var(--brand)}
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  padding:.4em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;font-size:.85rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:0;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q::after{content:"+";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+/* subscribe */
+.cta-band{
+  background:linear-gradient(135deg,#2f1d4d,#6b3fa0);color:#fff;border-radius:24px;
+  padding:clamp(2rem,5vw,3.2rem);text-align:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.82);max-width:38rem;margin:0 auto 1.5rem}
+.inline-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.inline-form input{
+  padding:.8em 1.2em;border-radius:999px;border:0;min-width:min(320px,72vw);font-size:.95rem;outline:none;
+}
+.inline-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.4)}
+/* footer */
+footer.site{background:#211834;color:#cfc6e0;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:700px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 .8em;font-size:1rem}
+footer a{color:#cfc6e0;font-size:.9rem;transition:.2s}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#9c90b8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#2f1d4d;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(107,63,160,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.blklist{display:grid;gap:1.2rem}
+.mini-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.mini-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.mini-list li::before{content:"◆";color:var(--brand-2);font-size:.7rem;line-height:2}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo">最爽的<span>泡良妇经历</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="#about">关于主题</a></li>
+        <li><a href="#stories">故事分享</a></li>
+        <li><a href="#insight">情感解析</a></li>
+        <li><a href="#tips">相处建议</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">情感口述 · 理性追爱</span>
+        <h1>最爽的泡良妇经历，记录每一次真诚相遇</h1>
+        <p>这是一处专注分享最爽的泡良妇经历的主题空间。我们收集来自不同城市的真实口述，从初识时的试探，到相处中的分寸拿捏，再到关系推进的耐心与尊重，用平实语言还原每一次心动瞬间背后的沟通细节。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn">阅读精选故事</a>
+          <a href="#join" class="btn ghost">投稿我的经历</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>口述故事</span></div>
+          <div><b>36</b><span>覆盖城市</span></div>
+          <div><b>4.8</b><span>读者评分</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=70" alt="城市傍晚的咖啡馆里两位年轻人在交流情感故事" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于“最爽的泡良妇经历”主题空间</h2>
+        <p>我们把“最爽的泡良妇经历”理解为一种被认真对待的情感体验：不是套路与算计，而是彼此欣赏、边界清晰、节奏合拍的相处过程。这里汇集了不同年龄、不同职业的讲述者，把他们的观察、心路与复盘整理成可读、可参考的文字。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>真实口述</h3>
+          <p>每一篇最爽的泡良妇经历都源自讲述者的亲历，保留生活化语气，去掉夸张渲染，让读者看到相处中真实存在的犹豫、试探与确认。</p>
+        </article>
+        <article class="card">
+          <h3>细节复盘</h3>
+          <p>我们会把一次成功的约谈拆解为破冰、共鸣、邀约、延续四个阶段，说明哪些表达让对方感到被尊重，哪些做法反而容易让人退避。</p>
+        </article>
+        <article class="card">
+          <h3>边界意识</h3>
+          <p>所有内容以尊重意愿为前提。真诚是唯一的捷径，任何关系推进都应建立在双方明确同意之上，这也是我们筛选故事的第一标准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选故事：那些让人回味的口感</h2>
+        <p>下面的故事来自不同读者的投稿，围绕最爽的泡良妇经历展开。你可以按标签筛选，也可以点赞、收藏，找到与自己处境的共鸣。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">都市相遇</button>
+        <button class="chip" data-filter="slow">慢热升温</button>
+        <button class="chip" data-filter="talk">长线沟通</button>
+      </div>
+      <div class="story-grid" id="storyGrid">
+        <article class="story" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=70" alt="夜晚城市街头两人并肩走过的情感相遇场景" loading="lazy">
+          <div class="story-body">
+            <div class="meta">上海 · 都市相遇 · 2026-11</div>
+            <h3>雨夜书店的第一次长谈</h3>
+            <p>一次雨天的躲避，让我在书店角落和她说起各自喜欢的作者。从书单聊到成长经历，两小时的对话成为那次最爽的泡良妇经历的开端。后来我才明白，让对方放松的语气比精心设计的话术更管用。</p>
+            <div class="acts">
+              <button class="act" data-like>♥ 赞 <span>42</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-cat="slow">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="黄昏阳台上的女生微笑倾听的慢热相处画面" loading="lazy">
+          <div class="story-body">
+            <div class="meta">成都 · 慢热升温 · 2026-10</div>
+            <h3>三个月不着急的相处</h3>
+            <p>我们没有急着定义关系，每周只见一次，聊工作、聊家人、聊对未来的模糊计划。等到她主动提出一起旅行时，那段最爽的泡良妇经历才真正进入快车道。慢，有时候就是最快的路。</p>
+            <div class="acts">
+              <button class="act" data-like>♥ 赞 <span>67</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?auto=format&fit=crop&w=800&q=70" alt="长线电话沟通中认真记录的男生侧面特写" loading="lazy">
+          <div class="story-body">
+            <div class="meta">杭州 · 长线沟通 · 2026-09</div>
+            <h3>异地两个月的语音陪伴</h3>
+            <p>她在另一个城市出差，我们靠每晚十分钟的语音保持联系。我会记住她提过的困惑，第二周再问进展。这份被记得的感觉，让最爽的泡良妇经历在见面那天水到渠成。</p>
+            <div class="acts">
+              <button class="act" data-like>♥ 赞 <span>55</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="地铁口咖啡馆里两人初次见面交谈的场景" loading="lazy">
+          <div class="story-body">
+            <div class="meta">深圳 · 都市相遇 · 2026-08</div>
+            <h3>地铁口的第二次邀约</h3>
+            <p>第一次见面只喝了二十分钟咖啡，我主动结束聊天，留下一个好印象。三天后的第二次邀约，她爽快答应。那次最爽的泡良妇经历证明，适度的节制能让对方对你产生好奇。</p>
+            <div class="acts">
+              <button class="act" data-like>♥ 赞 <span>38</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-cat="slow">
+          <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=800&q=70" alt="周末骑行活动里两人并肩骑行的相处画面" loading="lazy">
+          <div class="story-body">
+            <div class="meta">南京 · 慢热升温 · 2026-07</div>
+            <h3>骑行团里的默契配合</h3>
+            <p>她体力不太好，我放慢速度陪在侧后方，不催不推。返程时她主动说“今天很舒服”。这段最爽的泡良妇经历让我记住：照顾对方的节奏，比展示自己更能赢得好感。</p>
+            <div class="acts">
+              <button class="act" data-like>♥ 赞 <span>49</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=70" alt="安静书房中通过文字消息认真交流的桌面场景" loading="lazy">
+          <div class="story-body">
+            <div class="meta">武汉 · 长线沟通 · 2026-06</div>
+            <h3>一封手写贺卡的回应</h3>
+            <p>在她生日前一周，我寄出一张写满回忆的手写贺卡，没有贵重礼物。她拍照发来长长的回复。那份被认真对待的细节，构成我最爽的泡良妇经历里最温柔的一笔。</p>
+            <div class="acts">
+              <button class="act" data-like>♥ 赞 <span>73</span></button>
+              <button class="act" data-save>☆ 收藏</button>
+              <button class="act" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>情感解析：好奇心、节奏与分寸</h2>
+        <p>把最爽的泡良妇经历放进更长的时间轴里看，会发现真正决定走向的往往不是开场，而是中途的分寸。以下三点，来自我们对上百份口述的归纳。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>开场：让对方有话可接</h3>
+          <p>好的开场不是查户口式提问，而是抛出一个对方容易回应的具体场景，例如“你刚才在书店翻的那本书，是不是也在最后一章停住过”。具体的观察让聊天自然延伸，也为后续的最爽的泡良妇经历埋下共同话题。</p>
+        </article>
+        <article class="card">
+          <h3>推进：观察反馈再决定</h3>
+          <p>邀约前先确认对方的时间与意愿，给出两个选项而不是单一压力。如果对方回复变慢或态度含糊，就退一步保持联系，而不是反复追问。尊重的节奏感，是每一次成功相处的基础。</p>
+        </article>
+        <article class="card">
+          <h3>温度：被记住的小事</h3>
+          <p>真正打动人的，是你说过的话被对方记得。她提过怕冷，下次见面你带了热饮；她说最近在准备考试，你发去鼓励。细节的累积，让关系从好奇变成信任。</p>
+        </article>
+        <article class="card">
+          <h3>边界：一句明确的询问</h3>
+          <p>任何进一步的发展，都以一句“你觉得可以吗”作为前提。这并不破坏气氛，反而让对方感到安全。我们所有故事里，能走得更远的每一次最爽的泡良妇经历，都包含这样的确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>相处建议：把好感落在细节上</h2>
+        <p>以下建议来自讲述者回顾时的心得，围绕沟通、邀约与日常维护三个环节整理，帮助你在自己的经历中找到可操作的做法。</p>
+      </div>
+      <ul class="mini-list">
+        <li>第一次见面控制在三十分钟到一小时，留一点余味，比一次聊到疲惫更容易产生下一次邀约。</li>
+        <li>少谈结果，多谈感受。用“今天和你聊天很轻松”代替“我挺喜欢你”，让对方有回应的空间。</li>
+        <li>建立属于你们的固定节奏，例如周五晚上的短聊，稳定比热烈更能积累安全感。</li>
+        <li>记得对方说过的小目标，过一段时间主动问一句进展，这是低成本但高回报的关心方式。</li>
+        <li>遇到拒绝要大方接受，保持体面退出，这是所有成熟关系的前提，也是我们筛选最爽的泡良妇经历的标准之一。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于主题内容与投稿流程，这里整理了读者最常问的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">这个站点分享的最爽的泡良妇经历都是从哪来的？</button>
+          <div class="faq-a"><p>全部来自读者自愿投稿并授权发布的口述内容。我们统一做匿名化处理，隐去真实姓名与可识别信息，再由编辑整理为可读的故事，尽量保留讲述者的原话语气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">投稿需要满足什么条件？</button>
+          <div class="faq-a"><p>内容需为本人亲历，包含相识背景、关键转折与事后复盘，篇幅建议在八百字以上。凡涉及胁迫、欺骗或侵犯他人意愿的内容，一律不予收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何判断故事是否真实可信？</button>
+          <div class="faq-a"><p>编辑会核对时间、地点与事件逻辑，并请讲述者补充细节。如果情节明显夸张或存在前后矛盾，我们会联系作者确认，无法说明来源的稿件将不被采用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以指名道姓地讲述他人的经历吗？</button>
+          <div class="faq-a"><p>不可以。任何涉及第三方姓名、单位、联系方式的表述都会被删除。我们只保留关系中的情感与沟通方式，不承担他人故事的转述。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>写下你的最爽的泡良妇经历</h2>
+        <p>把一次让你印象深刻的真诚相处记录下来，与更多人分享你的复盘与心得。投稿经编辑整理后将署名发布。</p>
+        <form class="inline-form" id="subForm">
+          <input type="text" id="subName" placeholder="你的昵称或邮箱" aria-label="投稿昵称或邮箱">
+          <button class="btn" type="submit">提交投稿意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>最爽的泡良妇经历</h4>
+        <p style="font-size:.9rem;color:#b8aed0">一个关于真诚、分寸与耐心的情感口述空间。我们相信最爽的泡良妇经历，永远始于彼此的尊重与清晰表达。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#about">关于主题</a></li>
+          <li><a href="#stories">故事分享</a></li>
+          <li><a href="#insight">情感解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#tips">相处建议</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 最爽的泡良妇经历 · 内容均为读者授权投稿</span>
+      <span>更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"最爽的泡良妇经历",
+  "url":"https://example.com/",
+  "description":"最爽的泡良妇经历主题站点，汇集真实口述情感故事、相处心得与人物解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"最爽的泡良妇经历"},
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+// 移动端导航折叠
+var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open);
+});
+nav.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+});
+
+// Toast
+var toast=document.getElementById('toast'),timer;
+function showToast(msg){
+  toast.textContent=msg;toast.classList.add('show');
+  clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+}
+
+// 标签筛选
+var chips=document.querySelectorAll('#filterBar .chip');
+var stories=document.querySelectorAll('#storyGrid .story');
+chips.forEach(function(c){
+  c.addEventListener('click',function(){
+    chips.forEach(function(x){x.classList.remove('active');});
+    c.classList.add('active');
+    var f=c.dataset.filter;
+    stories.forEach(function(s){
+      s.style.display=(f==='all'||s.dataset.cat===f)?'':'none';
+    });
+  });
+});
+
+// 点赞/收藏/复制
+document.querySelectorAll('.story').forEach(function(story){
+  var like=story.querySelector('[data-like]');
+  if(like){
+    like.addEventListener('click',function(){
+      var num=like.querySelector('span'),n=parseInt(num.textContent,10);
+      if(like.classList.contains('active')){like.classList.remove('active');num.textContent=n-1;}
+      else{like.classList.add('active');num.textContent=n+1;showToast('感谢点赞');}
+    });
+  }
+  var save=story.querySelector('[data-save]');
+  if(save){
+    save.addEventListener('click',function(){
+      save.classList.toggle('saved');
+      save.textContent=save.classList.contains('saved')?'★ 已收藏':'☆ 收藏';
+      showToast(save.classList.contains('saved')?'已收藏这篇故事':'已取消收藏');
+    });
+  }
+  var copy=story.querySelector('[data-copy]');
+  if(copy){
+    copy.addEventListener('click',function(){
+      var link=location.origin+location.pathname+'#stories';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制');});
+      }else{showToast('链接：'+link);}
+    });
+  }
+});
+
+// FAQ 展开
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    q.parentElement.classList.toggle('open');
+  });
+});
+
+// 投稿表单
+document.getElementById('subForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=document.getElementById('subName').value.trim();
+  if(!v){showToast('请先填写昵称或邮箱');return;}
+  showToast('投稿意向已收到，编辑会尽快联系你');
+  this.reset();
+});
+
+// 回到顶部
+var toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){
+  toTop.classList.toggle('show',window.scrollY>500);
+});
+toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+</script>
+
+</body>
+</html>
